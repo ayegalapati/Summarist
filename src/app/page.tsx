@@ -2,6 +2,7 @@ import Image from "next/image";
 import styles from "./page.module.css";
 
 export default function Home() {
+  console.log("Firebase project:", process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID);
   return (
     <div className={styles.page}>
       <main className={styles.main}>
@@ -15,7 +16,7 @@ export default function Home() {
         />
         <div className={styles.intro}>
           <h1>
-            To get started, edit the{" "}
+            To get started, edit the {" "}
             <code className={styles.code}>page.tsx</code> file.
           </h1>
           <p>

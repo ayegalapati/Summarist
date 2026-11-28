@@ -1,3 +1,4 @@
+import LoginButton from "@/components/LoginButton";
 import { BsStarFill } from "react-icons/bs";
 
 const reviews = [
@@ -67,7 +68,7 @@ export default function Reviews() {
             ))}
           </div>
           <div className="reviews__btn--wrapper">
-            <button className="btn home__cta--btn">Login</button>
+            <LoginButton className="btn home__cta--btn" />
           </div>
         </div>
       </div>

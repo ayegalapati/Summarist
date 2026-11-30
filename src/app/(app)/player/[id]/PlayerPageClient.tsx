@@ -28,11 +28,11 @@ export default function PlayerPageClient() {
 
   // Someone typing /player/<premium id> directly still has to be subscribed
   useEffect(() => {
-    if (!book || user.loading) return;
+    if (!book || user.loading || user.planLoading) return; // wait until we know their plan
     if (book.subscriptionRequired && user.plan === "basic") {
       router.replace("/choose-plan");
     }
-  }, [book, user.loading, user.plan, router]);
+  }, [book, user.loading, user.planLoading, user.plan, router]);
 
   if (book === undefined) return <PlayerSkeleton />;
   if (book === null) return <div className="summary">Book not found.</div>;
